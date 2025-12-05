@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f3f4f6;
+}
+
+.container{
+    width: 350px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.input-box{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-box input{
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #bbb;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+}
+
+.input-box input:focus{
+    border-color: #4caf50;
+}
+
+.input-box button{
+    padding: 10px 15px;
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.input-box button:hover{
+    background: #43a047;
+}
+
+.task-list{
+    list-style: none;
+}
+
+.task-list li{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}
+
+.task-list li input{
+    margin-right: 10px;
+}
